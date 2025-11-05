@@ -5,7 +5,6 @@
 cypress/
 docker/
 scripts/
-patches/
 
 # Test files
 **/*.test.ts
@@ -21,8 +20,6 @@ renovate.json
 .git-blame-ignore-revs
 .gitattributes
 codecov.yml
-biome.jsonc
-turbo.json
 
 # Documentation
 CHANGELOG.md
@@ -45,7 +42,6 @@ node_modules/
 .bundlemonrc.json
 .editorconfig
 .npmignore
-.npmrc
 
 # Package dev dependencies
 packages/testing/
