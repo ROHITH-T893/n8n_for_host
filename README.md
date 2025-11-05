@@ -6,6 +6,35 @@ This is a production-optimized version of n8n workflow automation platform confi
 
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/ROHITH-T893/n8n_for_host)
 
+## Environment Variables Setup
+
+After importing to Vercel, add these environment variables in your Vercel dashboard:
+
+### Required:
+```
+N8N_ENCRYPTION_KEY=YOUR_GENERATED_KEY_HERE
+```
+Generate your encryption key with: `node -e "console.log(require('crypto').randomBytes(32).toString('base64'))"`
+
+### Pre-configured in vercel.json:
+- `NODE_ENV=production`
+- `DB_TYPE=sqlite`
+- `N8N_LOG_LEVEL=info`
+- `N8N_PROTOCOL=https`
+- `N8N_SECURE_COOKIE=true`
+- `WEBHOOK_URL` (auto-configured for Vercel)
+
+### Optional Database Configuration:
+If you want to use PostgreSQL or MySQL instead of SQLite:
+```
+DB_TYPE=postgresdb
+DB_POSTGRESDB_HOST=your-db-host
+DB_POSTGRESDB_PORT=5432
+DB_POSTGRESDB_DATABASE=n8n
+DB_POSTGRESDB_USER=your-username
+DB_POSTGRESDB_PASSWORD=your-password
+```
+
 ## Key Capabilities
 
 - **Code When You Need It**: Write JavaScript/Python, add npm packages, or use the visual interface

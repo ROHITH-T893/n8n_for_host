@@ -31,7 +31,6 @@
     "WEBHOOK_URL": "https://$VERCEL_URL",
     "N8N_PROTOCOL": "https",
     "N8N_SECURE_COOKIE": "true",
-    "N8N_ENCRYPTION_KEY": "ZIiiovUgeQzjbAb+bIhHCq9X+AeWBLmhGJGBs2ip0mk=",
     "DB_TYPE": "sqlite",
     "N8N_LOG_LEVEL": "info"
   },
