@@ -1,0 +1,43 @@
+{
+  "version": 2,
+  "name": "n8n-workflow-automation",
+  "builds": [
+    {
+      "src": "packages/cli/bin/n8n",
+      "use": "@vercel/node",
+      "config": {
+        "maxLambdaSize": "250mb"
+      }
+    }
+  ],
+  "routes": [
+    {
+      "src": "/webhook/(.*)",
+      "dest": "/packages/cli/bin/n8n"
+    },
+    {
+      "src": "/rest/(.*)",
+      "dest": "/packages/cli/bin/n8n"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/packages/cli/bin/n8n"
+    }
+  ],
+  "env": {
+    "NODE_ENV": "production",
+    "N8N_HOST": "0.0.0.0",
+    "N8N_PORT": "5678",
+    "WEBHOOK_URL": "https://$VERCEL_URL",
+    "N8N_PROTOCOL": "https",
+    "N8N_SECURE_COOKIE": "true",
+    "N8N_ENCRYPTION_KEY": "ZIiiovUgeQzjbAb+bIhHCq9X+AeWBLmhGJGBs2ip0mk=",
+    "DB_TYPE": "sqlite",
+    "N8N_LOG_LEVEL": "info"
+  },
+  "functions": {
+    "packages/cli/bin/n8n": {
+      "maxDuration": 30
+    }
+  }
+}

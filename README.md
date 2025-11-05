@@ -1,10 +1,10 @@
-![Banner image](https://user-images.githubusercontent.com/10284570/173569848-c624317f-42b1-45a6-ab09-f0ea3c247648.png)
+# n8n for Vercel Hosting
 
-# n8n - Secure Workflow Automation for Technical Teams
+This is a production-optimized version of n8n workflow automation platform configured for Vercel deployment.
 
-n8n is a workflow automation platform that gives technical teams the flexibility of code with the speed of no-code. With 400+ integrations, native AI capabilities, and a fair-code license, n8n lets you build powerful automations while maintaining full control over your data and deployments.
+## Quick Deploy to Vercel
 
-![n8n.io - Screenshot](https://raw.githubusercontent.com/n8n-io/n8n/master/assets/n8n-screenshot-readme.png)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/ROHITH-T893/n8n_for_host)
 
 ## Key Capabilities
 

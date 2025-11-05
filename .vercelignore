@@ -1,0 +1,56 @@
+# Files and directories to exclude from Vercel deployment
+.devcontainer/
+.github/
+.vscode/
+cypress/
+docker/
+scripts/
+patches/
+
+# Test files
+**/*.test.ts
+**/*.test.js
+**/__tests__/
+**/test/
+jest.config.*
+vitest.*
+
+# Development files
+lefthook.yml
+renovate.json
+.git-blame-ignore-revs
+.gitattributes
+codecov.yml
+biome.jsonc
+turbo.json
+
+# Documentation
+CHANGELOG.md
+CLAUDE.md
+CODE_OF_CONDUCT.md
+CONTRIBUTING.md
+CONTRIBUTOR_LICENSE_AGREEMENT.md
+SECURITY.md
+*.md
+
+# Node modules and locks (will be installed by Vercel)
+node_modules/
+.pnpm-store/
+.turbo/
+
+# Development configs
+.prettierignore
+.prettierrc.js
+.actrc
+.bundlemonrc.json
+.editorconfig
+.npmignore
+.npmrc
+
+# Package dev dependencies
+packages/testing/
+packages/node-dev/
+packages/@n8n/eslint-config/
+
+# Large assets not needed for basic functionality
+assets/
